@@ -1,10 +1,11 @@
 {
-  "name": "saucelabsdemo",
+  "name": "saucelabsdemo1",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "tests:login": "env-cmd -f .env.uat npx playwright test login.spec.ts",
+    "bbb": "env-cmd -f .env.uat npx playwright test bbb.spec.ts",
     "tests:headed": "env-cmd -f .env.uat npx playwright test --headed",
     "tests:headless": "env-cmd -f .env.uat npx playwright test",
     "tests:headed:all": "env-cmd -f .env.prod npx playwright test --headed",
@@ -21,14 +22,14 @@
   "author": "Alok Sharma",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.61.1",
-    "@types/node": "^26.1.1",
-    "allure-commandline": "^2.43.0",
-    "allure-playwright": "^3.10.2",
-    "dotenv": "^17.4.2",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.15.0",
+    "dotenv": "^18.0.10",
     "env-cmd": "^11.0.0",
     "husky": "^9.1.7",
-    "playwright": "^1.61.1",
+    "playwright": "^1.65.1",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
   }
